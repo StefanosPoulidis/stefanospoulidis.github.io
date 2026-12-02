@@ -45,7 +45,7 @@ Prior to my PhD, I was an entrepreneur and was recognized on the Forbes 30 Under
 
 <p class="research-interests-heading"><strong>Research interests</strong></p>
 
-human-AI collaboration, AI-enabled operations, behavioral operations, algorithmic advice, human capital development
+human-AI collaboration, AI-enabled operations, human capital development, behavioral operations
 
 ## Research
 

@@ -8,15 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate in Decision Sciences at INSEAD. I am immensely fortunate to be advised by [Hamsa Bastani](https://hamsabastani.github.io/index.html) and [Spyros Zoumpoulis](https://www.insead.edu/faculty-personal-site/spyros-zoumpoulis/research).
+I am a PhD candidate in Decision Sciences at INSEAD, advised by [Hamsa Bastani](https://hamsabastani.github.io/index.html) and [Spyros Zoumpoulis](https://www.insead.edu/faculty-personal-site/spyros-zoumpoulis/research).
 
-My research studies how to design and govern human-AI systems that improve decision quality and performance without weakening human learning. Across behavioral and field experiments, industry collaborations, and mathematical modeling, I examine when AI guidance helps people make better decisions and when it backfires by substituting for effort, disrupting cognitive flow, or encouraging over-reliance.
+My research studies human-AI collaboration and the impact of technology on human capabilities. Across field and behavioral experiments, industry collaborations, and mathematical modeling, I identify the mechanisms through which algorithms and AI affect both human skill expression (applying existing skills effectively) and skill development (acquiring and improving skills over time). I then build on these mechanisms in application-focused work, with the goal of contributing to the design and governance of sustainably effective and safe human-AI systems.
 
-My work highlights a central tension in human-AI collaboration: AI assistance that improves immediate performance can also reduce decision-makers' situational awareness in subsequent decisions, degrading performance. It has also shown that AI help can undermine long-term learning when it replaces productive struggle within a learner's Zone of Proximal Development. My goal is to develop evidence-based frameworks that help teams and organizations deploy AI in ways that improve productivity while sustaining human judgment and skill development over time.
+Prior to my PhD, I was an entrepreneur and was recognized on the Forbes 30 Under 30 list for Greece. I also contributed to women&#39;s economic development through public policy and education roles at MExoxo.
 
-Prior to my PhD, I embarked on an entrepreneurial journey, earning recognition on the <a href="https://www.forbesgreece.gr/forbes-30-under-30-2021/3497509/stefanos-stib-poulidis" target="_blank" rel="noopener">Forbes 30 Under 30</a> list for Greece. I also contributed to women’s economic development through my public policy and education roles at <a href="https://www.mexoxo.com/" target="_blank" rel="noopener">MExoxo</a>.
-
-I hold a B.S. and M.S. in Electrical and Computer Engineering from the National Technical University of Athens. 
+I hold a B.S. and M.S. in Electrical and Computer Engineering from the National Technical University of Athens.
 
 <p>
   <a href="/files/Stefanos_Poulidis_CV.pdf" class="cv-link">

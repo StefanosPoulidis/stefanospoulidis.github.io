@@ -10,11 +10,9 @@ redirect_from:
 
 I am a PhD candidate in Decision Sciences at INSEAD, advised by [Hamsa Bastani](https://hamsabastani.github.io/index.html) and [Spyros Zoumpoulis](https://www.insead.edu/faculty-personal-site/spyros-zoumpoulis/research).
 
-My research studies human-AI collaboration and the impact of technology on human capabilities. Across field and behavioral experiments, industry collaborations, and mathematical modeling, I identify the mechanisms through which algorithms and AI affect both human skill expression (applying existing skills effectively) and skill development (acquiring and improving skills over time). I then build on these mechanisms in application-focused work, with the goal of contributing to the design and governance of sustainably effective and safe human-AI systems.
+My research studies human-AI collaboration and the impact of technology on human capabilities. Across field and behavioral experiments, industry collaborations, and mathematical modeling, I identify the mechanisms through which algorithms and AI affect human skill expression (applying existing skills effectively) and skill development (acquiring and improving skills over time). I then build on these mechanisms in operational settings such as healthcare, platforms, and workplaces, with the goal of contributing to the design and governance of sustainably effective and safe human-AI systems.
 
-Prior to my PhD, I was an entrepreneur and was recognized on the Forbes 30 Under 30 list for Greece. I also contributed to women&#39;s economic development through public policy and education roles at MExoxo.
-
-I hold a B.S. and M.S. in Electrical and Computer Engineering from the National Technical University of Athens.
+Prior to my PhD, I was an entrepreneur and was recognized on the Forbes 30 Under 30 list for Greece. I hold a B.S. and M.S. in Electrical and Computer Engineering from the National Technical University of Athens.
 
 <p>
   <a href="/files/Stefanos_Poulidis_CV.pdf" class="cv-link">

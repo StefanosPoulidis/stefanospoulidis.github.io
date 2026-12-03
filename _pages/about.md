@@ -170,7 +170,7 @@ human-AI collaboration, AI-enabled operations, human capital development, behavi
       <img src="{{ site.baseurl }}/assets/images/media/wired-greece-constant-ai-assistance.png" alt="WIRED Greece headline for Constant AI Assistance Makes Us Learn Less" loading="lazy">
     </a>
     <p class="media-mention-source">WIRED Greece</p>
-    <h3><a href="https://wired.com.gr/article/i-monimi-voitheia-tou-ai-mas-kanei-na-mathainoume-ligotera/" hreflang="el" target="_blank" rel="noopener">Constant AI Assistance Makes Us Learn Less</a> <small>(in Greek)</small></h3>
+    <h3><a href="https://wired.com.gr/article/i-monimi-voitheia-tou-ai-mas-kanei-na-mathainoume-ligotera/" hreflang="el" target="_blank" rel="noopener">Constant AI Assistance Makes Us Learn Less</a> <small>(in&nbsp;Greek)</small></h3>
   </article>
 
   <article class="media-mention-card">

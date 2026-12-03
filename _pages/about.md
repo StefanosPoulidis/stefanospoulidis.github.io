@@ -98,13 +98,13 @@ human-AI collaboration, AI-enabled operations, human capital development, behavi
   <h3 class="research-group__title" id="work-in-progress">Work in Progress</h3>
   <div class="research-list">
     <section class="research-item research-item--compact">
-      <h4>Generative AI Workflows at Work</h4>
-      <p class="research-authors"><u>Stefanos Poulidis</u>, Hamsa Bastani, and Spyros Zoumpoulis</p>
-      <p class="paper-status"><em>Data analysis in progress; industry collaboration.</em></p>
+      <h4>The Human–AI Division of Labor in Reusable Agent Workflows</h4>
+      <p class="research-authors">Leonard Boussioux<sup>*</sup>, K. Cho<sup>*</sup>, <u>Stefanos Poulidis</u><sup>*</sup>, and Z. Zhao<sup>*</sup> <em>(* denotes equal contribution)</em></p>
+      <p class="paper-status"><em>Draft available on request.</em></p>
     </section>
 
     <section class="research-item research-item--compact">
-      <h4>Beyond More or Less AI: Component Selection in Human-AI Workflows</h4>
+      <h4>Human–AI System Design under Outside Options</h4>
       <p class="research-authors"><u>Stefanos Poulidis</u></p>
       <p class="paper-status"><em>Draft available on request.</em></p>
     </section>
@@ -116,9 +116,9 @@ human-AI collaboration, AI-enabled operations, human capital development, behavi
     </section>
 
     <section class="research-item research-item--compact">
-      <h4>Born Automated: The New Work of AI Agents</h4>
-      <p class="research-authors">Leonard Boussioux<sup>*</sup>, K. Cho<sup>*</sup>, <u>Stefanos Poulidis</u><sup>*</sup>, and Z. Zhao<sup>*</sup> <em>(* denotes equal contribution)</em></p>
-      <p class="paper-status"><em>Draft available on request.</em></p>
+      <h4>Generative AI Workflows at Work</h4>
+      <p class="research-authors"><u>Stefanos Poulidis</u>, Hamsa Bastani, and Spyros Zoumpoulis</p>
+      <p class="paper-status"><em>Data analysis in progress; industry collaboration.</em></p>
     </section>
   </div>
 </section>
@@ -163,6 +163,14 @@ human-AI collaboration, AI-enabled operations, human capital development, behavi
     </a>
     <p class="media-mention-source">The Economist</p>
     <h3><a href="https://www.economist.com/business/2026/04/30/ai-and-the-danger-of-cognitive-surrender" target="_blank">AI and the danger of cognitive surrender</a></h3>
+  </article>
+
+  <article class="media-mention-card">
+    <a href="https://wired.com.gr/article/i-monimi-voitheia-tou-ai-mas-kanei-na-mathainoume-ligotera/" hreflang="el" target="_blank" rel="noopener" class="media-mention-image-link">
+      <img src="{{ site.baseurl }}/assets/images/media/wired-greece-constant-ai-assistance.png" alt="WIRED Greece headline for Constant AI Assistance Makes Us Learn Less" loading="lazy">
+    </a>
+    <p class="media-mention-source">WIRED Greece</p>
+    <h3><a href="https://wired.com.gr/article/i-monimi-voitheia-tou-ai-mas-kanei-na-mathainoume-ligotera/" hreflang="el" target="_blank" rel="noopener">Constant AI Assistance Makes Us Learn Less</a> <small>(in Greek)</small></h3>
   </article>
 
   <article class="media-mention-card">

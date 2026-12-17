@@ -91,18 +91,17 @@ human-AI collaboration, AI-enabled operations, human capital development, behavi
       <p class="research-authors">Ke Li, &hellip;, <u>Stefanos Poulidis</u>, &hellip;, Eric Luis Uhlmann</p>
       <p class="paper-status"><em>Under Review</em>, <strong>Organization Science</strong></p>
     </section>
+
+    <section class="research-item">
+      <h4><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7834958" target="_blank" rel="noopener">Human–AI System Design under Shadow AI</a></h4>
+      <p class="research-authors"><u>Stefanos Poulidis</u> and Xinyu Liang</p>
+    </section>
   </div>
 </section>
 
 <section class="research-group" aria-labelledby="work-in-progress">
   <h3 class="research-group__title" id="work-in-progress">Work in Progress</h3>
   <div class="research-list">
-    <section class="research-item research-item--compact">
-      <h4>Human–AI System Design under Shadow AI</h4>
-      <p class="research-authors"><u>Stefanos Poulidis</u> and Xinyu Liang</p>
-      <p class="paper-status"><em>Draft available on request.</em></p>
-    </section>
-
     <section class="research-item research-item--compact">
       <h4>The Human–AI Division of Labor in Reusable Agent Workflows</h4>
       <p class="research-authors">Leonard Boussioux<sup>*</sup>, Kanghyun Cho<sup>*</sup>, <u>Stefanos Poulidis</u><sup>*</sup>, and Ziyi Zhao<sup>*</sup> <em>(* denotes equal contribution)</em></p>
